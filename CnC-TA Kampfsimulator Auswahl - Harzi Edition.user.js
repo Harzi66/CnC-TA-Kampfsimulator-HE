@@ -11,6 +11,8 @@
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @grant        unsafeWindow
+// @downloadURL  https://raw.githubusercontent.com/Harzi66/CnC-TA-Kampfsimulator-HE/main/CnC-TA%20Kampfsimulator%20Auswahl%20-%20Harzi%20Edition.user.js
+// @updateURL    https://raw.githubusercontent.com/Harzi66/CnC-TA-Kampfsimulator-HE/main/CnC-TA%20Kampfsimulator%20Auswahl%20-%20Harzi%20Edition.user.js
 // ==/UserScript==
 
 (function () {
