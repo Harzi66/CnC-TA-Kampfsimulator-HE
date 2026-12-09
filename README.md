@@ -159,3 +159,20 @@ Integration und Auswahlmenü:
 Die Harzi Edition integriert die Originalcodes der jeweiligen Simulatoren in einem gemeinsamen Userscript. Die ursprünglichen Autorenangaben und Credits bleiben dabei erhalten.
 
 Vielen Dank an alle ursprünglichen Entwickler und Mitwirkenden für ihre Arbeit an den Kampfsimulatoren.
+
+
+---
+
+# Lizenz und Rechte
+
+Dieses Repository enthält mehrere voneinander zu unterscheidende Bestandteile:
+
+- **Harzi-eigene Bestandteile:** Das von Harzi erstellte Auswahlmenü, die Auswahl- und Speicherlogik sowie die eigene Integration und Zusammenführung der Simulatoren bleiben urheberrechtlich Harzi / Harzi66 zugeordnet. Eine kommerzielle Nutzung dieser eigenen Bestandteile bedarf der vorherigen ausdrücklichen schriftlichen Erlaubnis.
+- **TACS:** Der integrierte Originalcode und die Beiträge der im Script und oben genannten Entwickler sind nicht Bestandteil der Harzi Free Use License. Für diese Bestandteile gelten die Rechte und Lizenzbedingungen ihrer jeweiligen Urheber.
+- **TABS V2:** Auch der integrierte Originalcode von Eistee, TheStriker, VisiG, Lobotommi, XDaast und NetquiK bleibt von der Harzi Free Use License ausgenommen. Es gelten die jeweiligen Rechte und Lizenzbedingungen.
+
+Die Harzi Free Use License wird nicht auf die eingebundenen Simulator-Codes übertragen und ersetzt oder beschränkt keine Rechte Dritter. Die Veröffentlichung dieses kombinierten Userscripts erteilt keine pauschale Erlaubnis zur kommerziellen Nutzung der Harzi-eigenen Bestandteile.
+
+Für eine kommerzielle Nutzung der Harzi-eigenen Auswahl- und Integrationsbestandteile ist vorab eine ausdrückliche schriftliche Erlaubnis erforderlich.
+
+Kontakt: **harzi66@protonmail.com**
